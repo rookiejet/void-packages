@@ -1,6 +1,6 @@
 # Template file for 'harper-cli'
 pkgname=harper-cli
-version=2.13.0
+version=3.4.0
 revision=1
 build_style=cargo
 make_build_args="--package harper-cli --package harper-ls"
@@ -14,7 +14,7 @@ license="Apache-2.0"
 homepage="https://writewithharper.com"
 changelog="https://github.com/Automattic/harper/releases"
 distfiles="https://github.com/Automattic/harper/archive/refs/tags/v${version}.tar.gz"
-checksum=c2576a84a81019399095eb1bdbd0b66a32a1dba780ff1dea2b3d083e8b20626e
+checksum=6f2a3cf305ddeced71b560e2bf9611e03c4d8f3bed40b62e95124d3a95692fc5
 
 _build_env() {
 	export CFLAGS_${RUST_TARGET//-/_}="${CFLAGS}" \
