@@ -1,6 +1,6 @@
 # Template file for 'task'
 pkgname=task
-version=3.5.0
+version=3.6.0
 revision=1
 archs="x86_64* aarch64* i686*" # aws-lc
 build_style=cmake
@@ -13,7 +13,7 @@ maintainer="Orphaned <orphan@voidlinux.org>"
 license="MIT"
 homepage="https://taskwarrior.org"
 distfiles="https://github.com/GothenburgBitFactory/taskwarrior/releases/download/v${version}/task-${version}.tar.gz"
-checksum=9ea64b411f8314414f440ec765dfdf5a86c9f6159df47e2f60cff3db6b31157a
+checksum=2873ca80feb03ac202816d69a57f06403bf1c2d7ca082ac9f3aa06ad9f1d7a8a
 
 post_extract() {
 	if [ "$CROSS_BUILD" ]; then
